@@ -8,5 +8,6 @@
 | [@slack/client](https://www.npmjs.com/package/@slack/client) | [slackapi/node-slack-sdk](https://github.com/slackapi/node-slack-sdk) |
 | [gitlab](https://www.npmjs.com/package/gitlab) | [jdalrymple/node-gitlab](https://github.com/jdalrymple/node-gitlab) |
 
+^ [TypeScript](https://www.typescriptlang.org/)
 - [ESLint](https://eslint.org/)
 - [Mocha](https://mochajs.org/)
