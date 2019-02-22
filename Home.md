@@ -5,6 +5,7 @@
 | [googleapis-common](https://www.npmjs.com/package/googleapis-common) | [googleapis/nodejs-googleapis-common](https://github.com/googleapis/nodejs-googleapis-common) |
 | [slack](https://www.npmjs.com/package/slack) | [smallwins/slack](https://github.com/smallwins/slack) |
 | [@slack/client](https://www.npmjs.com/package/@slack/client) | [slackapi/node-slack-sdk](https://github.com/slackapi/node-slack-sdk) |
+| [gitlab](https://www.npmjs.com/package/gitlab) | [jdalrymple/node-gitlab](https://github.com/jdalrymple/node-gitlab) |
 
 - [ESLint](https://eslint.org/)
 - [Mocha](https://mochajs.org/)
