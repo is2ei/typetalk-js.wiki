@@ -3,6 +3,7 @@
 | [@octokit/rest](https://www.npmjs.com/package/@octokit/rest) | [octokit/rest.js](https://github.com/octokit/rest.js) |
 | [googleapis](https://www.npmjs.com/package/googleapis) | [googleapis/google-api-nodejs-client](https://github.com/googleapis/google-api-nodejs-client) |
 | [googleapis-common](https://www.npmjs.com/package/googleapis-common) | [googleapis/nodejs-googleapis-common](https://github.com/googleapis/nodejs-googleapis-common) |
+| [@google-cloud/storage](https://www.npmjs.com/package/@google-cloud/storage) | [googleapis/nodejs-storage](https://github.com/googleapis/nodejs-storage) |
 | [slack](https://www.npmjs.com/package/slack) | [smallwins/slack](https://github.com/smallwins/slack) |
 | [@slack/client](https://www.npmjs.com/package/@slack/client) | [slackapi/node-slack-sdk](https://github.com/slackapi/node-slack-sdk) |
 | [gitlab](https://www.npmjs.com/package/gitlab) | [jdalrymple/node-gitlab](https://github.com/jdalrymple/node-gitlab) |
