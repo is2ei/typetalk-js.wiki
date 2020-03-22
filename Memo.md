@@ -17,5 +17,6 @@
 ### Misc
 - [Search result of “discord” - Qiita](https://qiita.com/search?q=discord)
 - [npm-package.json | npm Documentation](https://docs.npmjs.com/files/package.json)
+- [Configuring ESLint - ESLint - Pluggable JavaScript linter](https://eslint.org/docs/user-guide/configuring)
 - [RESTful API Design - Second Edition - Youtube](https://www.youtube.com/watch?v=QpAhXa12xvU)
 - [RESTful API Design, Second Edition - SlideShare](https://www.slideshare.net/apigee/restful-api-design-second-edition)
