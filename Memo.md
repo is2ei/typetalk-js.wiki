@@ -15,5 +15,6 @@
 - [bitinn/node-fetch](https://github.com/bitinn/node-fetch)
 
 ### Misc
+- [Search result of “discord” - Qiita](https://qiita.com/search?q=discord)
 - [RESTful API Design - Second Edition - Youtube](https://www.youtube.com/watch?v=QpAhXa12xvU)
 - [RESTful API Design, Second Edition - SlideShare](https://www.slideshare.net/apigee/restful-api-design-second-edition)
