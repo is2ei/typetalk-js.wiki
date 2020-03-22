@@ -16,5 +16,6 @@
 
 ### Misc
 - [Search result of “discord” - Qiita](https://qiita.com/search?q=discord)
+- [npm-package.json | npm Documentation](https://docs.npmjs.com/files/package.json)
 - [RESTful API Design - Second Edition - Youtube](https://www.youtube.com/watch?v=QpAhXa12xvU)
 - [RESTful API Design, Second Edition - SlideShare](https://www.slideshare.net/apigee/restful-api-design-second-edition)
